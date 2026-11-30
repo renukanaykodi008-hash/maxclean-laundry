@@ -18,18 +18,18 @@ git init
 
 echo.
 echo [3/5] Adding all files to staging...
-git add .
+git add -A
 
 echo.
 echo [4/5] Committing changes (Version 2.0)...
 git commit -m "Version 2.0 - Official Maxclean Final with WhatsApp Direct Booking & Instant Price Estimator"
 
 echo.
-echo [5/5] Connecting to GitHub and pushing...
+echo [5/5] Connecting to GitHub and pushing (Force Push)...
 git branch -M main
 git remote remove origin >nul 2>&1
 git remote add origin https://github.com/renukanaykodi008-hash/maxclean-laundry.git
-git push -u origin main
+git push -u origin main --force
 
 echo.
 echo ====================================================
