@@ -159,11 +159,11 @@
     }
     html {
       scroll-padding-top: 130px;
+      scroll-behavior: smooth;
     }
-    html, body {
-      overflow-x: hidden;
+    body {
+      overflow-x: clip;
       width: 100%;
-      position: relative;
     }
     .modal-backdrop {
       background: rgba(2, 38, 88, 0.75);
@@ -211,7 +211,6 @@
         <nav class="hidden md:flex items-center space-x-6 text-sm font-bold text-slate-700 tracking-wide">
           <a href="#about" class="hover:text-brandBlue transition-colors py-1">About Us</a>
           <a href="#services" class="hover:text-brandBlue transition-colors py-1">Services</a>
-          <a href="#pricing-calculator" class="text-emerald-600 hover:text-emerald-700 transition-colors py-1 flex items-center gap-1.5 font-bold"><i class="fab fa-whatsapp text-emerald-500"></i> Price Estimator</a>
           <a href="#contact" class="hover:text-brandBlue transition-colors py-1">Contact Us</a>
           <button 
             onclick="openBookingModal()" 
@@ -253,7 +252,6 @@
     <div id="mobileNavMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3 font-bold text-sm text-slate-700 shadow-xl">
       <a href="#about" onclick="toggleMobileNav()" class="block hover:text-brandBlue py-1">About Us</a>
       <a href="#services" onclick="toggleMobileNav()" class="block hover:text-brandBlue py-1">Services</a>
-      <a href="#pricing-calculator" onclick="toggleMobileNav()" class="block text-emerald-600 font-bold py-1 flex items-center gap-2"><i class="fab fa-whatsapp text-emerald-500"></i> WhatsApp Price Estimator</a>
       <a href="#contact" onclick="toggleMobileNav()" class="block hover:text-brandBlue py-1">Contact Us</a>
       <button onclick="openBookingModal(); toggleMobileNav();" class="w-full mt-2 py-3 bg-[#FF5A34] text-white text-center rounded-xl font-bold text-xs uppercase tracking-wider">
         Schedule Free Pickup
@@ -272,56 +270,51 @@
       <!-- Slide 1: Shoe Dry Clean (Default Active) -->
       <div class="hero-bg-slide absolute inset-0 slide-fade slide-active">
         <img 
-          src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/shoeee.jpg" 
+          src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1600&q=85" 
           alt="Shoe Dry Clean Bangalore" 
           class="w-full h-full object-cover object-center"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/65"></div>
       </div>
 
       <!-- Slide 2: Saree Dry Clean -->
       <div class="hero-bg-slide absolute inset-0 slide-fade slide-hidden">
         <img 
-          src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/Max-clean-design1-2g.jpg" 
+          src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=85" 
           alt="Saree Dry Clean Bangalore" 
           class="w-full h-full object-cover object-center"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/65"></div>
       </div>
 
       <!-- Slide 3: Suit Dry Clean -->
       <div class="hero-bg-slide absolute inset-0 slide-fade slide-hidden">
         <img 
-          src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/Max-clean-design41.jpg" 
+          src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1600&q=85" 
           alt="Suit Dry Clean Bangalore" 
           class="w-full h-full object-cover object-center"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/65"></div>
       </div>
 
       <!-- Slide 4: Carpet Dry Clean -->
       <div class="hero-bg-slide absolute inset-0 slide-fade slide-hidden">
         <img 
-          src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/carpett.jpg" 
+          src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1600&q=85" 
           alt="Carpet Dry Clean Bangalore" 
           class="w-full h-full object-cover object-center"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/65"></div>
       </div>
 
       <!-- Slide 5: Curtains Dry Clean -->
       <div class="hero-bg-slide absolute inset-0 slide-fade slide-hidden">
         <img 
-          src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/Curtainssss.jpg" 
+          src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85" 
           alt="Curtains Dry Clean Bangalore" 
           class="w-full h-full object-cover object-center"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent sm:via-white/65"></div>
       </div>
 
       <!-- Content Overlay (Exact Original Content & Front Top-Left Schedule Free Pickup Button) -->
@@ -413,10 +406,9 @@
         <div class="lg:col-span-6 relative">
           <div class="rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/Saree.jpg" 
+              src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1000&q=85" 
               alt="We Are A Quality Laundry Provider In Bangalore" 
               class="w-full h-96 object-cover"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80';"
             />
           </div>
           
@@ -431,7 +423,7 @@
         <!-- Right: Exact Text from maxcleanlaundry.in -->
         <div class="lg:col-span-6 space-y-5">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-50 text-brandBlue border border-blue-200">
-            <i class="fas fa-sparkles text-brandOrange"></i>
+            <i class="fas fa-star text-brandOrange"></i>
             <span>About Max Clean</span>
           </div>
           
@@ -440,12 +432,11 @@
           </h2>
           
           <p class="text-slate-600 text-sm leading-relaxed">
-            Max Clean Laundry is a premium laundry services company based in Bangalore. We are backed by a team that has more than two decades of experience, we can understand your needs and demand more than anyone in this field.
+            Max Clean Laundry is a premium laundry and dry-cleaning company based in Bangalore. Backed by a team with more than two decades of industry experience, we understand your garment care needs better than anyone in this field.
           </p>
           
           <p class="text-slate-600 text-sm leading-relaxed">
-            We have two Industrial Plants- one in Doddballapur and one in Hegdenagar. Our two plants are fully equipped with the most modern machinery, backed by a fully trained team who are committed to handling your laundry with utmost care. The plants are spread across 20,000 sq feet and are equipped to handle 35,000 pieces of laundry every day. We also have 6 Dry Clean Showrooms spread across Bangalore. Experience and expertise make Max Clean a leader in the industry.
-            So leave your worries to us along with your laundry and we will ensure that your trust in us is never broken.
+            We operate two industrial plants — one in Doddaballapur and one in Hegde Nagar — fully equipped with modern machinery and a trained team dedicated to handling your laundry with utmost care. Our facilities span 20,000 sq. ft. and process up to 35,000 garments every day, alongside 6 Dry Clean Showrooms across Bangalore. Experience and expertise make Max Clean a trusted leader in the industry, so you can leave your laundry worries to us with complete confidence.
           </p>
 
           <!-- Exact Check List from maxcleanlaundry.in -->
@@ -498,10 +489,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/03/5.new_.jpg" 
+              src="https://images.unsplash.com/photo-1489274495757-95c7c837b101?auto=format&fit=crop&w=800&q=80" 
               alt="Steam Press" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/iron.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -519,10 +509,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/03/6.new_.jpg" 
+              src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80" 
               alt="Dry Cleaning" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/dry-cleanning.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -540,7 +529,7 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/08/Saree.jpg" 
+              src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" 
               alt="Saree Dry Cleaning" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
             />
@@ -560,10 +549,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/elementor/thumbs/banner-1-pke48ban1rdepaj8sg6t834y4eh8c7s1ysgoiefhj4.jpg" 
+              src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80" 
               alt="Sanitized KG Laundry" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/Sanitized-KG-Laundry.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -581,10 +569,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/elementor/thumbs/saree-pk7fhl02h19sf9fzephbpltuzpotnugkqghl1aoebk.jpg" 
+              src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80" 
               alt="Saree Polishing" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/sari.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -602,10 +589,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/02/blanket-1-1.jpg" 
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" 
               alt="Blanket Dry Cleaning" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/blankets.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -623,10 +609,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/02/shoe-laundry-1.jpg" 
+              src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80" 
               alt="Shoe Laundry" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/shoe-cleaning.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -644,10 +629,9 @@
         <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group text-center">
           <div class="h-48 overflow-hidden bg-slate-100 flex items-center justify-center p-2">
             <img 
-              src="https://maxcleanwebsite.digion.co.in/wp-content/uploads/2022/02/curtain-1.jpg" 
+              src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" 
               alt="Curtain Care" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl" loading="lazy"
-              onerror="this.onerror=null; this.src='https://maxmlaundry.digion.co.in/wp-content/uploads/2024/05/curtain.jpg';"
             />
           </div>
           <div class="p-5 space-y-3">
@@ -658,183 +642,6 @@
                 Order Now
               </button>
             </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 3.5 INTERACTIVE PRICE ESTIMATOR & 1-CLICK WHATSAPP BOOKING CALCULATOR     -->
-  <!-- ========================================================================= -->
-  <section id="pricing-calculator" class="py-16 bg-gradient-to-b from-slate-50 to-white border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200">
-          <i class="fab fa-whatsapp text-emerald-500 text-sm"></i>
-          <span>Instant WhatsApp Cost Estimator</span>
-        </div>
-        <h2 class="text-2xl sm:text-4xl font-black text-slate-900">
-          Calculate Your Laundry Bill & Book on WhatsApp
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-500">
-          Select garments below to see instant estimated cost with <strong>20% First Order Discount</strong>!
-        </p>
-      </div>
-
-      <!-- Calculator Main Box -->
-      <div class="max-w-5xl mx-auto bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-        
-        <!-- Left 7 cols: Interactive Garments List -->
-        <div class="lg:col-span-7 p-6 sm:p-8 space-y-4 border-b lg:border-b-0 lg:border-r border-slate-100">
-          <div class="flex items-center justify-between">
-            <h3 class="font-extrabold text-slate-900 text-base">Select Your Clothes & Care</h3>
-            <span class="text-xs text-slate-400 font-normal">Tap + to add</span>
-          </div>
-
-          <div class="space-y-2.5 max-h-[380px] overflow-y-auto pr-1">
-            <!-- Item 1: Saree Dry Clean -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Silk / Designer Saree</div>
-                <div class="text-[11px] text-slate-500">Dry Clean & Expert Rolling • ₹250 / pc</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('saree', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-saree" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('saree', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-
-            <!-- Item 2: Men's Suit / Blazer -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Suit / Blazer (2 Pcs)</div>
-                <div class="text-[11px] text-slate-500">German Solvent Dry Clean • ₹350 / pc</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('suit', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-suit" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('suit', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-
-            <!-- Item 3: Shoe Laundry -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Shoe / Sneaker Dry Clean</div>
-                <div class="text-[11px] text-slate-500">Deep Cleaning & Sanitization • ₹350 / pair</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('shoe', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-shoe" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('shoe', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-
-            <!-- Item 4: Blanket / Quilt -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Blanket / Quilt (Double Bed)</div>
-                <div class="text-[11px] text-slate-500">Sanitized Wash & Fluff Dry • ₹300 / pc</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('blanket', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-blanket" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('blanket', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-
-            <!-- Item 5: Shirts / Trousers Steam Press -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Steam Press (Shirts / Trousers)</div>
-                <div class="text-[11px] text-slate-500">Wrinkle-free Italian Press • ₹25 / pc</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('press', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-press" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('press', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-
-            <!-- Item 6: Sanitized KG Laundry -->
-            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/40 border border-slate-100 transition">
-              <div>
-                <div class="font-bold text-xs sm:text-sm text-slate-800">Sanitized KG Laundry (Daily Wear)</div>
-                <div class="text-[11px] text-slate-500">Wash, Dry & Fold • ₹79 / Kg</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" onclick="updateQty('kg', -1)" class="w-8 h-8 rounded-xl bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold text-sm flex items-center justify-center transition cursor-pointer">-</button>
-                <span id="qty-kg" class="w-7 text-center font-black text-sm text-slate-900">0</span>
-                <button type="button" onclick="updateQty('kg', 1)" class="w-8 h-8 rounded-xl bg-[#022658] text-white hover:bg-[#FF5A34] font-bold text-sm flex items-center justify-center transition cursor-pointer">+</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right 5 cols: Live Estimate & WhatsApp Button -->
-        <div class="lg:col-span-5 bg-[#022658] text-white p-6 sm:p-8 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between border-b border-white/10 pb-3">
-              <span class="text-xs font-mono uppercase text-sky-200">Order Estimate</span>
-              <span class="text-[11px] font-bold text-emerald-300 bg-emerald-500/20 border border-emerald-400/30 px-2 py-0.5 rounded-full">
-                20% OFF APPLIED
-              </span>
-            </div>
-
-            <div class="space-y-2 text-xs">
-              <div class="flex justify-between text-slate-200">
-                <span>Selected Items:</span>
-                <span id="summary-total-items" class="font-bold text-white">0 Items</span>
-              </div>
-              <div class="flex justify-between text-slate-200">
-                <span>Estimated Subtotal:</span>
-                <span id="summary-subtotal" class="font-bold text-white">₹0</span>
-              </div>
-              <div class="flex justify-between text-emerald-300 font-semibold">
-                <span>First Order Discount (20%):</span>
-                <span id="summary-discount">-₹0</span>
-              </div>
-              <div class="flex justify-between text-slate-200">
-                <span>Doorstep Pickup & Delivery:</span>
-                <span class="text-emerald-300 font-bold">FREE</span>
-              </div>
-            </div>
-
-            <div class="border-t border-white/10 pt-3 flex items-center justify-between">
-              <div>
-                <p class="text-[10px] text-sky-200 font-mono">ESTIMATED TOTAL</p>
-                <p id="summary-grand-total" class="text-3xl font-black text-white">₹0</p>
-              </div>
-              <div class="text-right text-[10px] text-slate-300 leading-tight">
-                *Final bill verified<br>at doorstep
-              </div>
-            </div>
-
-            <!-- Customer Name & Area -->
-            <div class="space-y-2 pt-1">
-              <input type="text" id="calcName" placeholder="Your Full Name" class="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs text-white placeholder-slate-300 focus:outline-none focus:border-[#FF5A34]">
-              <input type="text" id="calcAddress" placeholder="Your Area / Bangalore Pincode" class="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs text-white placeholder-slate-300 focus:outline-none focus:border-[#FF5A34]">
-            </div>
-          </div>
-
-          <!-- 1-Click WhatsApp Button -->
-          <div class="pt-5">
-            <button 
-              type="button"
-              onclick="bookViaWhatsAppCalculator()" 
-              class="w-full py-3.5 bg-emerald-500 hover:bg-emerald-600 text-white rounded-xl font-black text-xs sm:text-sm uppercase tracking-wider shadow-xl shadow-emerald-900/40 hover:scale-[1.02] transition-all flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <i class="fab fa-whatsapp text-lg"></i>
-              <span>Book on WhatsApp with Estimate</span>
-            </button>
-            <p class="text-[10px] text-center text-sky-200 mt-2">
-              Instant pickup confirmation • 0 Advance Payment
-            </p>
           </div>
         </div>
 
@@ -885,57 +692,61 @@
         
         <!-- Step 1: You Order -->
         <div class="text-center space-y-4">
-          <div class="w-20 h-20 mx-auto flex items-center justify-center">
-            <img src="https://www.maxcleanlaundry.in/images/Order.png" alt="You Order" class="h-16 w-auto object-contain" onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/3500/3500833.png';"/>
+          <div class="w-20 h-20 mx-auto rounded-2xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brandBlue text-3xl shadow-sm">
+            <img src="https://www.maxcleanlaundry.in/images/Order.png" alt="You Order" class="h-14 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"/>
+            <i class="fas fa-mobile-alt hidden"></i>
           </div>
           <div class="w-10 h-10 rounded-full bg-brandBlue text-white font-black text-sm flex items-center justify-center mx-auto shadow-md">
             1
           </div>
           <h3 class="font-extrabold text-lg text-slate-900">You Order</h3>
           <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
-            Schedule your pickup online(call/website/app)
+            Schedule your pickup online via call, website, or WhatsApp.
           </p>
         </div>
 
         <!-- Step 2: We Collect -->
         <div class="text-center space-y-4">
-          <div class="w-20 h-20 mx-auto flex items-center justify-center">
-            <img src="https://www.maxcleanlaundry.in/images/Collect.png" alt="We Collect" class="h-16 w-auto object-contain" onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/2830/2830312.png';"/>
+          <div class="w-20 h-20 mx-auto rounded-2xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brandBlue text-3xl shadow-sm">
+            <img src="https://www.maxcleanlaundry.in/images/Collect.png" alt="We Collect" class="h-14 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"/>
+            <i class="fas fa-shopping-bag hidden"></i>
           </div>
           <div class="w-10 h-10 rounded-full bg-brandBlue text-white font-black text-sm flex items-center justify-center mx-auto shadow-md">
             2
           </div>
           <h3 class="font-extrabold text-lg text-slate-900">We Collect</h3>
           <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
-            Upon collection have your clothes ready - our delivery executive will bring a bag for you.
+            Upon collection, keep your clothes ready — our delivery executive will bring a laundry bag for you.
           </p>
         </div>
 
         <!-- Step 3: We Clean -->
         <div class="text-center space-y-4">
-          <div class="w-20 h-20 mx-auto flex items-center justify-center">
-            <img src="https://www.maxcleanlaundry.in/images/Clean.png" alt="We Clean" class="h-16 w-auto object-contain" onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/995/995053.png';"/>
+          <div class="w-20 h-20 mx-auto rounded-2xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brandBlue text-3xl shadow-sm">
+            <img src="https://www.maxcleanlaundry.in/images/Clean.png" alt="We Clean" class="h-14 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"/>
+            <i class="fas fa-soap hidden"></i>
           </div>
           <div class="w-10 h-10 rounded-full bg-brandBlue text-white font-black text-sm flex items-center justify-center mx-auto shadow-md">
             3
           </div>
           <h3 class="font-extrabold text-lg text-slate-900">We Clean</h3>
           <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
-            We clean your clothes with utmost care using environment friendly solvents.
+            We clean your clothes with utmost care using environment-friendly solvents.
           </p>
         </div>
 
         <!-- Step 4: We Deliver -->
         <div class="text-center space-y-4">
-          <div class="w-20 h-20 mx-auto flex items-center justify-center">
-            <img src="https://www.maxcleanlaundry.in/images/Deliver.png" alt="We Deliver" class="h-16 w-auto object-contain" onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/2830/2830305.png';"/>
+          <div class="w-20 h-20 mx-auto rounded-2xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brandBlue text-3xl shadow-sm">
+            <img src="https://www.maxcleanlaundry.in/images/Deliver.png" alt="We Deliver" class="h-14 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"/>
+            <i class="fas fa-truck hidden"></i>
           </div>
           <div class="w-10 h-10 rounded-full bg-brandBlue text-white font-black text-sm flex items-center justify-center mx-auto shadow-md">
             4
           </div>
           <h3 class="font-extrabold text-lg text-slate-900">We Deliver</h3>
           <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
-            Select your delivery time and we'll deliver to your door.
+            Select your convenient delivery slot and we'll deliver right to your door.
           </p>
         </div>
 
@@ -982,10 +793,10 @@
             <span class="w-8 h-8 rounded-lg bg-blue-100 text-brandBlue flex items-center justify-center font-bold text-sm">
               <i class="fas fa-calendar-alt"></i>
             </span>
-            <h3 class="font-bold text-base text-slate-900">Easy to schedule a pick up</h3>
+            <h3 class="font-bold text-base text-slate-900">Easy To Schedule A Pickup</h3>
           </div>
           <p class="text-xs text-slate-600 leading-relaxed pl-11">
-            Create an account on our website/app. When you schedule a pickup, enter all the details along with the delivery type and our delivery agent will be sent to your location to collect your order.
+            Schedule your pickup easily via our website, phone call, or WhatsApp. Enter your address and preferred slot, and our delivery agent will arrive at your doorstep to collect your order.
           </p>
         </div>
 
@@ -995,10 +806,10 @@
             <span class="w-8 h-8 rounded-lg bg-blue-100 text-brandBlue flex items-center justify-center font-bold text-sm">
               <i class="fab fa-whatsapp"></i>
             </span>
-            <h3 class="font-bold text-base text-slate-900">Instant Order Update</h3>
+            <h3 class="font-bold text-base text-slate-900">Instant Order Updates</h3>
           </div>
           <p class="text-xs text-slate-600 leading-relaxed pl-11">
-            We will send regular updates of your order to your Whatsapp and Mail, to assist you keep a track of your laundry.
+            We send regular updates of your order via WhatsApp and email to help you track your laundry at every stage.
           </p>
         </div>
 
@@ -1008,10 +819,10 @@
             <span class="w-8 h-8 rounded-lg bg-blue-100 text-brandBlue flex items-center justify-center font-bold text-sm">
               <i class="fas fa-shipping-fast"></i>
             </span>
-            <h3 class="font-bold text-base text-slate-900">Standard & express Delivery</h3>
+            <h3 class="font-bold text-base text-slate-900">Standard & Express Delivery</h3>
           </div>
           <p class="text-xs text-slate-600 leading-relaxed pl-11">
-            We try to deliver your garments back to you, fresh & clean, as fast as possible. Standard Delivery- 3 to 4 days, Express Delivery- 48 hrs
+            We deliver your garments fresh and clean as fast as possible. Standard Delivery: 3 to 4 days • Express Delivery: 48 hours.
           </p>
         </div>
 
@@ -1094,7 +905,7 @@
           <div class="space-y-3">
             <div class="text-amber-400 text-sm">★★★★☆</div>
             <p class="text-xs text-slate-600 leading-relaxed italic">
-              "Kudos to the team. I got the cloths delivered on the same day with good quality of work, really appreciate it."
+              "Kudos to the team. I got the clothes delivered on the same day with good quality of work, really appreciate it."
             </p>
           </div>
           <div class="pt-3 border-t border-slate-200/60 flex items-center gap-3">
@@ -1134,44 +945,44 @@
         <!-- FAQ 1 -->
         <div class="faq-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-sm hover:text-brandBlue transition-colors cursor-pointer">
-            <span>Which areas in Bangalore you offer your services??</span>
+            <span>Which areas in Bangalore do you offer your services?</span>
             <i class="fas fa-plus text-brandOrange faq-icon transition-transform ml-3"></i>
           </button>
           <div class="faq-answer hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            We serve all across Bangalore.
+            We serve all across Bangalore with free doorstep pickup and delivery.
           </div>
         </div>
 
         <!-- FAQ 2 -->
         <div class="faq-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-sm hover:text-brandBlue transition-colors cursor-pointer">
-            <span class="uppercase">HOW DO I CANCEL MY ORDER?</span>
+            <span>How do I cancel my order?</span>
             <i class="fas fa-plus text-brandOrange faq-icon transition-transform ml-3"></i>
           </button>
           <div class="faq-answer hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            You can just call/chat with our customer support to cancel your order.
+            You can simply call or chat with our customer support team on WhatsApp to cancel or reschedule your order.
           </div>
         </div>
 
         <!-- FAQ 3 -->
         <div class="faq-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-sm hover:text-brandBlue transition-colors cursor-pointer">
-            <span>What is the process to schedule a pick up?</span>
+            <span>What is the process to schedule a pickup?</span>
             <i class="fas fa-plus text-brandOrange faq-icon transition-transform ml-3"></i>
           </button>
           <div class="faq-answer hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            To schedule a pick up, you can either visit our website/app or call/WhatsApp chat with our Customer Support.
+            To schedule a pickup, you can book directly on our website, call +91 9900318000, or message our customer support on WhatsApp.
           </div>
         </div>
 
         <!-- FAQ 4 -->
         <div class="faq-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-sm hover:text-brandBlue transition-colors cursor-pointer">
-            <span class="uppercase">CAN I ADD EXTRA ITEMS TO MY ORDER WHEN YOU COLLECT?</span>
+            <span>Can I add extra items to my order when you collect?</span>
             <i class="fas fa-plus text-brandOrange faq-icon transition-transform ml-3"></i>
           </button>
           <div class="faq-answer hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Yes you can – just give any extra items you have to our delivery executive.
+            Yes, you can — simply hand any extra items to our delivery executive at the time of collection.
           </div>
         </div>
 
@@ -1183,8 +994,8 @@
           </button>
           <div class="faq-answer hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
             <ul class="list-disc pl-5 space-y-1">
-              <li>Standard Delivery- delivery will be done within 3-4 days</li>
-              <li>Express Delivery – delivery will be done within 48 hrs</li>
+              <li>Standard Delivery: Delivered within 3–4 days</li>
+              <li>Express Delivery: Delivered within 48 hours</li>
             </ul>
           </div>
         </div>
@@ -1252,7 +1063,7 @@
             />
           </div>
           <p class="text-xs text-slate-300 leading-relaxed max-w-xs">
-            #90/1, Wheeler Road Extension D'costa Square,Bengaluru, Karnataka 560084
+            #90/1, Wheeler Road Extension, D'Costa Square, Bengaluru, Karnataka 560084
           </p>
           <div class="space-y-2 text-xs pt-1">
             <div class="flex items-center gap-2.5 text-slate-200">
@@ -1328,21 +1139,21 @@
             <li>
               <a href="#contact" class="hover:text-white transition-colors flex items-center gap-2">
                 <span class="text-[#FF7043] font-bold text-sm leading-none">»</span>
-                <span>KASAVANAHALLI</span>
+                <span>Kasavanahalli</span>
               </a>
             </li>
           </ul>
         </div>
 
-        <!-- Column 4: Join Us, Newsletter & Social (Exact from Screenshot 1) -->
+        <!-- Column 4: Join Us, Newsletter & Social -->
         <div class="space-y-4">
           <div class="space-y-2.5">
-            <button onclick="openBookingModal()" class="w-full sm:w-40 py-2 px-4 bg-transparent border border-slate-600 text-slate-200 hover:border-[#FF7043] hover:text-white text-xs font-semibold rounded transition-colors text-center block cursor-pointer">
+            <a href="https://api.whatsapp.com/send?phone=919900318000&text=Hi%20MaxClean!%20I%20would%20like%20to%20inquire%20about%20career%20or%20franchise%20opportunities." target="_blank" class="w-full sm:w-44 py-2 px-4 bg-transparent border border-slate-600 text-slate-200 hover:border-[#FF7043] hover:text-white text-xs font-semibold rounded transition-colors text-center block">
               Join Us
-            </button>
-            <button onclick="openBookingModal()" class="w-full sm:w-40 py-2 px-4 bg-transparent border border-slate-600 text-slate-200 hover:border-[#FF7043] hover:text-white text-xs font-semibold rounded transition-colors text-center block cursor-pointer">
-              Newsletter
-            </button>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=919900318000&text=Hi%20MaxClean!%20Please%20share%20latest%20offers%20and%2020%25%20first-order%20discount%20updates." target="_blank" class="w-full sm:w-44 py-2 px-4 bg-transparent border border-slate-600 text-slate-200 hover:border-[#FF7043] hover:text-white text-xs font-semibold rounded transition-colors text-center block">
+              Get Offers & Updates
+            </a>
           </div>
           <div class="flex items-center gap-4 pt-2 text-slate-300">
             <a href="https://www.facebook.com/maxcleanlaundry/" target="_blank" class="hover:text-[#FF7043] text-sm transition-colors" aria-label="Facebook">
@@ -1356,9 +1167,9 @@
 
       </div>
 
-      <!-- Exact Copyright Line (Screenshot 1) -->
+      <!-- Production Copyright Line -->
       <div class="pt-6 text-center text-[11px] text-slate-400 tracking-wider uppercase">
-        ©2026 MAX CLEAN LAUNDRY ALL RIGHTS RESERVED • VERSION 2.0 (INSTANT WHATSAPP DIRECT BOOKING & PRICE ESTIMATOR)
+        © 2026 Max Clean Laundry. All Rights Reserved.
       </div>
 
     </div>
@@ -1411,6 +1222,21 @@
           </span>
           <h3 class="text-2xl font-black text-slate-900 mt-1">Schedule Free Pickup</h3>
           <p class="text-xs text-slate-500">Free pickup & delivery across all Bangalore locations.</p>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Service Selected</label>
+          <select id="custService" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:border-brandOrange focus:bg-white font-semibold">
+            <option value="General Pickup / Multiple Services">General Pickup / Multiple Services</option>
+            <option value="Steam Press">Steam Press</option>
+            <option value="Dry Cleaning">Dry Cleaning</option>
+            <option value="Saree Dry Cleaning">Saree Dry Cleaning</option>
+            <option value="Sanitized KG Laundry">Sanitized KG Laundry</option>
+            <option value="Saree Polishing">Saree Polishing</option>
+            <option value="Blanket Dry Cleaning">Blanket Dry Cleaning</option>
+            <option value="Shoe Laundry">Shoe Laundry</option>
+            <option value="Curtain Care">Curtain Care</option>
+          </select>
         </div>
 
         <div>
@@ -1594,6 +1420,7 @@
 
     function resetModal() {
       if (modalForm) modalForm.reset();
+      document.getElementById('custService').value = 'General Pickup / Multiple Services';
       document.getElementById('custName').value = '';
       document.getElementById('custPhone').value = '';
       document.getElementById('custPincode').value = '';
@@ -1604,6 +1431,9 @@
 
     function openBookingModal(serviceName = '') {
       resetModal();
+      if (serviceName) {
+        document.getElementById('custService').value = serviceName;
+      }
       bookingModal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
     }
@@ -1616,19 +1446,25 @@
 
     function handleModalSubmit(e) {
       e.preventDefault();
+      const service = document.getElementById('custService').value;
       const name = document.getElementById('custName').value.trim();
       const phone = document.getElementById('custPhone').value.trim();
       const pin = document.getElementById('custPincode').value.trim();
       const slot = document.getElementById('custSlot').value;
       const addr = document.getElementById('custAddress').value.trim();
 
-      if (phone.length !== 10) {
+      if (!/^\d{10}$/.test(phone)) {
         alert("Please enter a valid 10-digit mobile number.");
+        return;
+      }
+      if (!/^\d{6}$/.test(pin)) {
+        alert("Please enter a valid 6-digit Bangalore pincode.");
         return;
       }
 
       const waText = encodeURIComponent(
         `Hi MaxClean Laundry! I want to confirm a doorstep pickup.\n\n` +
+        `🧺 Service: ${service}\n` +
         `👤 Name: ${name}\n` +
         `📞 Phone: ${phone}\n` +
         `📍 Pincode: ${pin}\n` +
@@ -1636,90 +1472,27 @@
         `⏰ Preferred Slot: ${slot}`
       );
 
-      document.getElementById('modalWhatsAppBtn').href = `https://wa.me/919900318000?text=${waText}`;
-      document.getElementById('modalSuccessMessage').innerHTML = `Thank you <strong>${name}</strong>! Your pickup has been scheduled for <strong>${slot}</strong> at Bangalore (${pin}). We will call you on <strong>${phone}</strong>.`;
+      document.getElementById('modalWhatsAppBtn').href = `https://api.whatsapp.com/send?phone=919900318000&text=${waText}`;
+      document.getElementById('modalSuccessMessage').innerHTML = `Thank you <strong>${name}</strong>! Your <strong>${service}</strong> pickup has been scheduled for <strong>${slot}</strong> at Bangalore (${pin}). We will call you on <strong>${phone}</strong>.`;
 
       modalForm.classList.add('hidden');
       successScreen.classList.remove('hidden');
     }
 
     // =========================================================================
-    // 6. WHATSAPP DIRECT BOOKING & PRICE CALCULATOR LOGIC
+    // 6. SMOOTH ANCHOR SCROLLING (CLEAN OFFSET UNDER FIXED HEADER)
     // =========================================================================
-    const PRICING_CATALOG = {
-      saree: { name: "Silk / Designer Saree (Dry Clean)", price: 250, qty: 0 },
-      suit: { name: "Suit / Blazer 2 Pcs (Dry Clean)", price: 350, qty: 0 },
-      shoe: { name: "Shoe / Sneaker (Dry Clean)", price: 350, qty: 0 },
-      blanket: { name: "Blanket / Quilt (Sanitized Wash)", price: 300, qty: 0 },
-      press: { name: "Steam Press (Shirts/Trousers)", price: 25, qty: 0 },
-      kg: { name: "Sanitized KG Laundry (Kg)", price: 79, qty: 0 }
-    };
-
-    function updateQty(key, change) {
-      if (!PRICING_CATALOG[key]) return;
-      PRICING_CATALOG[key].qty = Math.max(0, PRICING_CATALOG[key].qty + change);
-      document.getElementById(`qty-${key}`).innerText = PRICING_CATALOG[key].qty;
-      recalculateBill();
-    }
-
-    function recalculateBill() {
-      let subtotal = 0;
-      let totalItems = 0;
-
-      for (const key in PRICING_CATALOG) {
-        const item = PRICING_CATALOG[key];
-        subtotal += item.qty * item.price;
-        totalItems += item.qty;
-      }
-
-      const discount = Math.round(subtotal * 0.20);
-      const grandTotal = Math.max(0, subtotal - discount);
-
-      document.getElementById('summary-total-items').innerText = `${totalItems} ${totalItems === 1 ? 'Item' : 'Items'}`;
-      document.getElementById('summary-subtotal').innerText = `₹${subtotal}`;
-      document.getElementById('summary-discount').innerText = `-₹${discount}`;
-      document.getElementById('summary-grand-total').innerText = `₹${grandTotal}`;
-    }
-
-    function bookViaWhatsAppCalculator() {
-      const name = document.getElementById('calcName').value.trim() || 'Valued Customer';
-      const addr = document.getElementById('calcAddress').value.trim() || 'Bangalore';
-
-      let itemsList = [];
-      let subtotal = 0;
-
-      for (const key in PRICING_CATALOG) {
-        const item = PRICING_CATALOG[key];
-        if (item.qty > 0) {
-          itemsList.push(`• ${item.name} x ${item.qty} = ₹${item.qty * item.price}`);
-          subtotal += item.qty * item.price;
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (!targetId || targetId === '#') return;
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-      }
-
-      if (itemsList.length === 0) {
-        alert("Please add at least 1 item or service to calculate and book!");
-        return;
-      }
-
-      const discount = Math.round(subtotal * 0.20);
-      const grandTotal = Math.max(0, subtotal - discount);
-
-      const waMsg = 
-        `👋 *Hi MaxClean Laundry & Dry Cleaners Bangalore!*\n\n` +
-        `I would like to schedule a free doorstep pickup with the *20% First Order Offer*:\n\n` +
-        `👤 *Name*: ${name}\n` +
-        `📍 *Area/Pincode*: ${addr}\n\n` +
-        `🧺 *Selected Items & Estimate*:\n` +
-        `${itemsList.join('\n')}\n\n` +
-        `💰 *Estimated Subtotal*: ₹${subtotal}\n` +
-        `🎁 *First Order 20% Discount*: -₹${discount}\n` +
-        `🏷️ *Estimated Total*: *₹${grandTotal}*\n` +
-        `🚚 *Doorstep Pickup & Drop*: *FREE*\n\n` +
-        `Please confirm our pickup slot. Thank you!`;
-
-      const waUrl = `https://api.whatsapp.com/send?phone=919900318000&text=${encodeURIComponent(waMsg)}`;
-      window.open(waUrl, '_blank');
-    }
+      });
+    });
 
     // Start Slider
     resetHeroTimer();
